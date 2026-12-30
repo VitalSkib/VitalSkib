@@ -24,15 +24,15 @@ Cinema 4D plugins, Windows utilities, and application customizations.
 <td width="50%" valign="top">
 <h2><img src="assets/icons/windhawk.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Windhawk Mods</h2>
 <p>Appearance and usability improvements for Explorer.</p>
-<p><a href="https://github.com/VitalSkib/explorer-status-metadata"><strong>Explorer Status Metadata</strong></a><br>Show file metadata in the Explorer status bar.</p>
-<p><a href="https://github.com/VitalSkib/explorer-visual-tweaks-dark"><strong>Explorer Visual Tweaks — Dark</strong></a><br>Selection highlights, disk bars, and Preview Pane tweaks.</p>
-<p><a href="https://github.com/VitalSkib/windhawk-mods">Windhawk mods collection — fork</a></p>
+<p><a href="https://github.com/VitalSkib/explorer-status-metadata"><img src="assets/icons/windhawk.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; <strong>Explorer Status Metadata</strong></a><br>Show file metadata in the Explorer status bar.</p>
+<p><a href="https://github.com/VitalSkib/explorer-visual-tweaks-dark"><img src="assets/icons/windhawk.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; <strong>Explorer Visual Tweaks — Dark</strong></a><br>Selection highlights, disk bars, and Preview Pane tweaks.</p>
+<p><a href="https://github.com/VitalSkib/windhawk-mods"><img src="assets/icons/windhawk.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; Windhawk mods collection — fork</a></p>
 </td>
 <td width="50%" valign="top">
 <h2><img src="assets/icons/other-applications.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Other Applications</h2>
 <p>Plugins and customizations for everyday applications.</p>
 <p><a href="https://github.com/VitalSkib/MPC-HC-Fluent"><img src="assets/icons/mpc-hc-fluent.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; <strong>MPC-HC Fluent</strong></a><br>Media Player Classic customization. Fork.</p>
-<p><a href="https://github.com/VitalSkib/Notepad-Line-Number-Highlight"><strong>Notepad++ Line Number Highlight</strong></a><br>Highlight the active line number.</p>
+<p><a href="https://github.com/VitalSkib/Notepad-Line-Number-Highlight"><img src="assets/icons/notepad-line-number-highlight.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; <strong>Notepad++ Line Number Highlight</strong></a><br>Highlight the active line number.</p>
 </td>
 </tr>
 </table>
